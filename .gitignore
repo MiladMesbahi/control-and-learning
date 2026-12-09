@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info/
+build/
+dist/
+
+# Environment (recreate with `uv sync`)
+.venv/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+
+# MuJoCo writes this file when it reports an error or warning
+MUJOCO_LOG.TXT
+
+# Training outputs (TensorBoard logs, model weights)
+runs/
+checkpoints/
