@@ -3,7 +3,11 @@
 
 ## Motivation
 
-What problem does this solve? Why should I care?
+1. What is the problem? What are we trying to accomplish?
+2. Why is it difficult? Why can't we solve it trivially?
+3. What do we know? What information and assumptions are available?
+4. What is the central idea? What mathematical insight makes progress possible?
+5. What does it buy us? What can we now compute, prove, or accomplish?
 
 ## References
 
