@@ -17,6 +17,8 @@ uv sync         # installs the exact versions pinned in uv.lock
 uv run pytest   # runs the tests
 ```
 
+Open a study's interactive notebook with `uv run marimo edit studies/<topic>/<notebook>.py`.
+
 ## Layout
 
 | Path | Contents |
@@ -25,4 +27,13 @@ uv run pytest   # runs the tests
 | `models/` | MuJoCo models (MJCF) |
 | `studies/<topic>/` | One study each: derivation, scripts, and results |
 | `tests/` | Correctness tests |
-| `docs/` | Shared notes and the [study template](docs/study_template.md) |
+| `docs/` | Concept notes by area, and the [study template](docs/study_template.md) |
+| `ROADMAP.md` | [Learning map](ROADMAP.md): three parallel tracks and the cycles that pair them |
+
+## Workflow
+
+1. **Notes:** while reading, write in `docs/<area>/<topic>.md`. Free-form, one file per topic, added to whenever the topic comes back.
+2. **Studies:** to derive, implement, or test something, copy the [study template](docs/study_template.md) to `studies/<topic>/README.md`. Its scripts and notebooks go in the same folder.
+3. **Pass 1:** fill the template from the top within a time budget, and stop at the Pass 1 checklist. Empty sections are fine.
+4. **Next action:** before stopping, write where to start next time at the top of the study.
+5. **Pass 2**, only when it is worth it: verification, experiments, and limitations. Code that a second study needs moves to `src/control_and_learning/` with a test in `tests/`.

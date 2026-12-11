@@ -18,6 +18,9 @@ dist/
 # MuJoCo writes this file when it reports an error or warning
 MUJOCO_LOG.TXT
 
+# marimo saves notebook outputs here on every edit session
+__marimo__/
+
 # Training outputs (TensorBoard logs, model weights)
 runs/
 checkpoints/
